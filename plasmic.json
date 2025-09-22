@@ -535,20 +535,6 @@
       "cssFilePath": "plasmic/applicant_tracking_system/plasmic.module.css",
       "components": [
         {
-          "id": "2aSAy9OiSAif",
-          "name": "Dashboard",
-          "type": "managed",
-          "projectId": "5oe7D88aDAUN7RAQgtrVM2",
-          "renderModuleFilePath": "plasmic/applicant_tracking_system/PlasmicDashboard.tsx",
-          "importSpec": {
-            "modulePath": "../pages/index.tsx"
-          },
-          "cssFilePath": "plasmic/applicant_tracking_system/PlasmicDashboard.module.css",
-          "scheme": "blackbox",
-          "componentType": "page",
-          "path": "/"
-        },
-        {
           "id": "ZZmTspU-1dmz",
           "name": "MetricCard",
           "type": "managed",
@@ -573,20 +559,6 @@
           "cssFilePath": "plasmic/applicant_tracking_system/PlasmicNavigation.module.css",
           "scheme": "blackbox",
           "componentType": "component"
-        },
-        {
-          "id": "rmLTMhuadRj3",
-          "name": "Positions",
-          "type": "managed",
-          "projectId": "5oe7D88aDAUN7RAQgtrVM2",
-          "renderModuleFilePath": "plasmic/applicant_tracking_system/PlasmicPositions.tsx",
-          "importSpec": {
-            "modulePath": "../pages/positions.tsx"
-          },
-          "cssFilePath": "plasmic/applicant_tracking_system/PlasmicPositions.module.css",
-          "scheme": "blackbox",
-          "componentType": "page",
-          "path": "/positions"
         },
         {
           "id": "Txq6SWeTH5Bi",
@@ -697,6 +669,20 @@
           "cssFilePath": "plasmic/applicant_tracking_system/PlasmicCard.module.css",
           "scheme": "blackbox",
           "componentType": "component"
+        },
+        {
+          "id": "rmLTMhuadRj3",
+          "name": "_",
+          "type": "managed",
+          "projectId": "5oe7D88aDAUN7RAQgtrVM2",
+          "renderModuleFilePath": "plasmic/applicant_tracking_system/Plasmic_.tsx",
+          "importSpec": {
+            "modulePath": "../pages/index.tsx"
+          },
+          "cssFilePath": "plasmic/applicant_tracking_system/Plasmic_.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/"
         }
       ],
       "icons": [

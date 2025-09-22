@@ -295,7 +295,7 @@ function PlasmicNewDepartment__RenderFunc(props: {
 
                         $steps["goToPositions"] = true
                           ? (() => {
-                              const actionArgs = { destination: `/positions` };
+                              const actionArgs = { destination: `/` };
                               return (({ destination }) => {
                                 if (
                                   typeof destination === "string" &&

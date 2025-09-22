@@ -381,7 +381,7 @@ function PlasmicNewPosition__RenderFunc(props: {
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField__ln7JX
+                            sty.formField___3RkQe
                           )}
                           label={"Title"}
                           name={"title"}
@@ -389,14 +389,14 @@ function PlasmicNewPosition__RenderFunc(props: {
                           <AntdInput
                             className={classNames(
                               "__wab_instance",
-                              sty.input__rd0Qe
+                              sty.input___2Py7K
                             )}
                           />
                         </FormItemWrapper>
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField__q7Bmv
+                            sty.formField__t1FP1
                           )}
                           label={"Description"}
                           name={"description"}
@@ -404,14 +404,14 @@ function PlasmicNewPosition__RenderFunc(props: {
                           <AntdInput
                             className={classNames(
                               "__wab_instance",
-                              sty.input__qxdIl
+                              sty.input__hicXu
                             )}
                           />
                         </FormItemWrapper>
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField___5TOyJ
+                            sty.formField__bizAe
                           )}
                           label={"Department"}
                           name={"department_id"}

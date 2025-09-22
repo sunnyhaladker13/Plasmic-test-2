@@ -384,7 +384,7 @@ function PlasmicNewCandidate__RenderFunc(props: {
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField___1Y7H
+                            sty.formField__d8GfA
                           )}
                           label={"Name"}
                           name={"name"}
@@ -397,14 +397,14 @@ function PlasmicNewCandidate__RenderFunc(props: {
                           <AntdInput
                             className={classNames(
                               "__wab_instance",
-                              sty.input__kyreh
+                              sty.input__xzWj9
                             )}
                           />
                         </FormItemWrapper>
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField__kb0I
+                            sty.formField__rFjxT
                           )}
                           label={"Email"}
                           name={"email"}
@@ -413,14 +413,14 @@ function PlasmicNewCandidate__RenderFunc(props: {
                           <AntdInput
                             className={classNames(
                               "__wab_instance",
-                              sty.input__h7PxJ
+                              sty.input__zZpvN
                             )}
                           />
                         </FormItemWrapper>
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField__mp9RF
+                            sty.formField__lyTsL
                           )}
                           label={"Phone"}
                           name={"phone"}
@@ -428,14 +428,14 @@ function PlasmicNewCandidate__RenderFunc(props: {
                           <AntdInput
                             className={classNames(
                               "__wab_instance",
-                              sty.input__b6RxT
+                              sty.input___0S2Oj
                             )}
                           />
                         </FormItemWrapper>
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField__mHjzC
+                            sty.formField__yewnU
                           )}
                           label={"Resume URL"}
                           name={"resume_url"}
@@ -443,14 +443,14 @@ function PlasmicNewCandidate__RenderFunc(props: {
                           <AntdInput
                             className={classNames(
                               "__wab_instance",
-                              sty.input__gENuH
+                              sty.input__vx0Kq
                             )}
                           />
                         </FormItemWrapper>
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField__vejA6
+                            sty.formField__maq7O
                           )}
                           label={"Applied for"}
                           name={"position_id"}
@@ -487,7 +487,7 @@ function PlasmicNewCandidate__RenderFunc(props: {
                         <FormItemWrapper
                           className={classNames(
                             "__wab_instance",
-                            sty.formField__qe5Fu
+                            sty.formField__vL7C
                           )}
                           label={"Notes"}
                           name={"notes"}
